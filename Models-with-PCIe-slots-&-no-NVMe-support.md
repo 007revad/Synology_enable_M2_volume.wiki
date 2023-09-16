@@ -1,4 +1,4 @@
-Synology models with PCie slots but don't (officially) support NVMe drives.
+Synology models with PCIe slots but don't (officially) support NVMe drives.
 ```
 DS1517+
 DS1817+
