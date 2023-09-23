@@ -78,7 +78,7 @@ SATA SSD
 
 **Notes**
 ```
-- DSM version requirement: 6.2-23739-2 onward (or 6.1-15284-2 onward with DSM 6.1) </br>
-- Operating system requirement for RS1221RP+, RS1221+, RS822RP+, and RS822+: DSM 7.2-64551 or later. </br>
+- DSM version requirement: 6.2-23739-2 onward (or 6.1-15284-2 onward with DSM 6.1)
+- Operating system requirement for RS1221RP+, RS1221+, RS822RP+, and RS822+: DSM 7.2-64551 or later.
 - RS1221RP+, RS1221+, RS822RP+, and RS822+ support M.2 NVMe SSD with the M2D18 add-in card.
 ```
