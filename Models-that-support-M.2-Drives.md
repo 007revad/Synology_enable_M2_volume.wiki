@@ -1,6 +1,6 @@
 Synology NAS models with internal M.2 slots or that officially support M.2 PCIe cards
 
-**DiskStations**
+### DiskStations
 
 * DS3622xs+
 * DS3617xsII
@@ -28,7 +28,7 @@ Synology NAS models with internal M.2 slots or that officially support M.2 PCIe 
 * DS423+
 * DS420+
 
-**RackStations**
+### RackStations
 
 * RS4021xs+
 * RS4017xs+
@@ -57,12 +57,12 @@ Synology NAS models with internal M.2 slots or that officially support M.2 PCIe 
 * RS818RP+
 * RS818+
 
-**FlashStations**
+### FlashStations
 
 * FS2017
 * FS1018
 
-**SA Series**
+### SA Series
 
 * SA6400
 * SA3600
