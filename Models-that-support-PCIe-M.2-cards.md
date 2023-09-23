@@ -22,10 +22,8 @@ NVMe SSD
 ```
 
 **Notes**
-```
 - DSM version requirement: 6.2.3-25426 or later version
 - DSM version requirement for RS18017xs+, RS4017xs+, RS3618xs, RS3617xs+, RS3617RPxs, DS3617xs and DS3617xsII: 7.0.1 or later version
-```
 
 
 ***
@@ -77,8 +75,6 @@ SATA SSD
 ```
 
 **Notes**
-```
 - DSM version requirement: 6.2-23739-2 onward (or 6.1-15284-2 onward with DSM 6.1)
 - Operating system requirement for RS1221RP+, RS1221+, RS822RP+, and RS822+: DSM 7.2-64551 or later.
 - RS1221RP+, RS1221+, RS822RP+, and RS822+ support M.2 NVMe SSD with the M2D18 add-in card.
-```
