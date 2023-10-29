@@ -1,4 +1,4 @@
-### Models that increase fan speed to full when PCIe network card is installed
+### Models that increase fan speed to high when PCIe network card is installed
 
 In DSM 7.2 `/etc.defaults/synoinfo.conf` contains:
 
