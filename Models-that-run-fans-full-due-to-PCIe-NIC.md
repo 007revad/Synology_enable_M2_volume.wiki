@@ -43,4 +43,7 @@ HD6500
 
 If you want the fans to run quieter try:
 
-`synosetkeyvalue /etc.defaults/synoinfo.conf support_fan_adjust_by_ext_nic "cool"`
+```
+synosetkeyvalue /etc.defaults/synoinfo.conf support_fan_adjust_by_ext_nic "cool"
+synosetkeyvalue /etc/synoinfo.conf support_fan_adjust_by_ext_nic "cool"
+```
