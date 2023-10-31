@@ -38,3 +38,9 @@ SA3200D
 
 HD6500
    ```
+
+**Possible Solution**
+
+If you want the fans to run quieter try:
+
+`synosetkeyvalue /etc.defaults/synoinfo.conf support_fan_adjust_by_ext_nic "cool"`
