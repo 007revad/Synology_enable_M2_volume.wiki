@@ -1,10 +1,10 @@
 Synology NAS models that have PCIe slots
 
 ```
-DS723+
-DS923+
+DS723+		E10G22-T1-Mini - PCIe 3.0 x2
+DS923+		E10G22-T1-Mini - PCIe 3.0 x2
 DS1517+
-DS1522+
+DS1522+		E10G22-T1-Mini - PCIe 3.0 x2
 DS1618+
 DS1621+
 DS1621xs+
@@ -20,7 +20,7 @@ DS3617xs
 DS3617xsII
 DS3622xs+
 
-RS422+
+RS422+		E10G22-T1-Mini - PCIe 3.0 x2
 RS818+
 RS818RP+
 RS820+
