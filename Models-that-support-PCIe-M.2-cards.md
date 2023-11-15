@@ -51,12 +51,6 @@ NVMe SSD
 https://www.synology.com/en-global/products/M2D18#specs
 
 ```
-NVMe SSD
-  22 series: RS822RP+, and RS822+
-  21 series: RS1221RP+, RS1221+
-```
-
-```
 NVMe & SATA SSD
   FS series: FS1018
   22 series: RS822RP+, RS822+
