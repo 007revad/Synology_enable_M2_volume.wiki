@@ -1,4 +1,4 @@
-### Models that support SAS drives
+Models that support SAS drives
 
 From DSM 7.2.1 synoinfo.conf
 ```
