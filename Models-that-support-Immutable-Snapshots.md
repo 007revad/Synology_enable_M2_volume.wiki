@@ -10,7 +10,7 @@ https://kb.synology.com/en-br/DSM/tutorial/which_synology_nas_models_support_Wri
 | 24-series | DS224+ |
 | 23-series | RS2423RP+, RS2423+, DS1823xs+, DS923+, DS723+, DS423+ |
 | 22-series | RS822+, RS822RP+, RS422+, DS3622xs+, DS2422+, DS1522+ |
-| 21-series | RS4021xs+, RS3621xs+, RS3621RPxs, RS2821RP+, RS2421+, RS2421RP+, RS1221+, RS1221RP+, DS1821+, DS1621xs+, DS1621+ |
+| 21-series | RS4021xs+, RS3621xs+, RS3621RPxs, RS2821RP+, RS2421+, RS2421RP+, RS1221+, RS1221RP+ <br> DS1821+, DS1621xs+, DS1621+ |
 | 20-series | RS820+, RS820RP+, DS1520+, DS920+, DS720+, DS620slim, DS420+, DS220+ |
 
 
