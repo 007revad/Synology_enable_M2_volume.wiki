@@ -3,7 +3,7 @@ Synology says Immutable Snapshots and WORM are only available on '20 series and 
 https://kb.synology.com/en-br/DSM/tutorial/which_synology_nas_models_support_WriteOnce_and_secure_snapshots
 
 | Series | Models |
-|--|--|
+|-----------|--|
 | HD-series | HD6500 |
 | FS-series | FS6400, FS3600, FS3410, FS3400, FS2500, FS2017, FS1018 |
 | SA-series | SA6400, SA3610, SA3600, SA3410, SA3400, SA3400D, SA3200D |
