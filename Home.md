@@ -2,7 +2,7 @@
 
 This is a place for me to store information of what various Synology models support.
 
-* [CPU-information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
+* [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
 * [Models that run fans full due to PCIe NIC](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-run-fans-full-due-to-PCIe-NIC)
 * [Models that support 200TB Volumes](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-200TB-Volumes)
