@@ -1,6 +1,6 @@
 All these models that support RAID F1 have support_diffraid="yes" in synoinfo.conf
 
-All models, even 2 bay models, have the same RaidF1 related files in /usr/syno/ <br>
+All models, even 2 bay models, seem to have the same RaidF1 related files in /usr/syno/ <br>
 Models checked: DS1821+, DS1520+, DS720+ 
 
 <br>
