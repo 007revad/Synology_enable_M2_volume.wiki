@@ -1,3 +1,10 @@
+All these models that support RAID F1 have support_diffraid="yes" in synoinfo.conf
+
+All models, even 2 bay models, have the same RaidF1 related files in /usr/syno/ <br>
+Models checked: DS1821+, DS1520+, DS720+ 
+
+<br>
+
 https://kb.synology.com/en-ro/DSM/tutorial/Which_Synology_NAS_models_support_RAID_F1
 
 *Synology stopped updating this list in Oct 2022*
