@@ -1,6 +1,4 @@
-### Expansion Unit support in DSM 7.2.1
-
-**Geminilake: DS1520+, DS920+ and DS720+** 
+### Geminilake: DS1520+, DS920+ and DS720+
 
 | File              | RX418 | DX517 | RX415 | DX513 | DX213 | Comment |
 |-------------------|-------|-------|-------|-------|-------|---------|
