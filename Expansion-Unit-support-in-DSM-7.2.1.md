@@ -1,3 +1,5 @@
+https://www.reddit.com/r/synology/comments/186s6h8/comment/kbaue3c/
+
 ### Geminilake: DS1520+, DS920+ and DS720+
 
 | File              | RX418 | DX517 | RX415 | DX513 | DX213 | Comment |
