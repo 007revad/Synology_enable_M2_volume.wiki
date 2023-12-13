@@ -3,6 +3,7 @@
 This is a place for me to store information of what various Synology models support.
 
 * [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
+* [eSATA Expansion Box Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Box-Support)
 * [Expansion Unit support in DSM-7.2.1](https://github.com/007revad/Synology_enable_M2_volume/wiki/Expansion-Unit-support-in-DSM-7.2.1)
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
 * [Models that run fans full due to PCIe NIC](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-run-fans-full-due-to-PCIe-NIC)
