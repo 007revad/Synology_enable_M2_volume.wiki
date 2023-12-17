@@ -28,5 +28,6 @@ This is a place for me to store information of what various Synology models supp
 * [PCIe network cards](https://github.com/007revad/Synology_enable_M2_volume/wiki/PCIe-network-cards)
 * [RAID min and max drives](https://github.com/007revad/Synology_enable_M2_volume/wiki/RAID-min-and-max-drives)
 * [SSD TRIM support](https://github.com/007revad/Synology_enable_M2_volume/wiki/SSD-TRIM-support)
+* [StorageManager package support](https://www.synology.com/en-global/dsm/packages/StorageManager?os_ver=7.2)
 * [Synology Update sites](https://github.com/007revad/Synology_enable_M2_volume/wiki/Synology-Update-sites)
 * [WDDA information](https://github.com/007revad/Synology_enable_M2_volume/wiki/WDDA-information)
