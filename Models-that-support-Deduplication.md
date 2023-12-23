@@ -17,4 +17,12 @@ https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplicati
 
 - At least 16 GB of memory is required to enable data deduplication.
 
+**Edit:** In my test on a DS720+ with only 2GB of memory I got a message saying at 4GB of system memory was needed.
+https://www.reddit.com/r/synology/comments/18oyu21/data_deduplication_only_needs_4gb_of_memory/
+
+<br>
+
+**Configure Data Deduplication:**
+
 https://kb.synology.com/en-br/DSM/help/DSM/StorageManager/volume_btrfs_dedup?version=7
+
