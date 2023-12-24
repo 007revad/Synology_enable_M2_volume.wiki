@@ -26,3 +26,10 @@ https://www.reddit.com/r/synology/comments/18oyu21/data_deduplication_only_needs
 
 https://kb.synology.com/en-br/DSM/help/DSM/StorageManager/volume_btrfs_dedup?version=7
 
+<br>
+
+**Configure Snapshot Replication and Data Deduplication:**
+
+https://kb.synology.com/en-br/DSM/tutorial/Configure_snapshot_replication_and_data_deduplication
+
+<br>
