@@ -1,4 +1,4 @@
-Synology models that officially support deduplication.
+### Synology models that officially support deduplication
 
 https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplication
 
@@ -16,10 +16,7 @@ https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplicati
 
 **Notes:**
 
-- RS3621xs+/RS3621RPxs need at least 16 GB of memory to enable data deduplication.
-
-**Edit:** In my test on a DS720+ with only 2GB of memory I got a message saying at 4GB of system memory was needed.
-https://www.reddit.com/r/synology/comments/18oyu21/data_deduplication_only_needs_4gb_of_memory/
+- RS3621xs+/RS3621RPxs and FS2500 need at least 16 GB of memory to enable data deduplication.
 
 <br>
 
@@ -32,5 +29,20 @@ https://kb.synology.com/en-br/DSM/help/DSM/StorageManager/volume_btrfs_dedup?ver
 **Configure Snapshot Replication and Data Deduplication:**
 
 https://kb.synology.com/en-br/DSM/tutorial/Configure_snapshot_replication_and_data_deduplication
+
+<br>
+
+***
+
+### Undocumented models that support deduplication
+
+DiskStation models that support Tiny Btrfs Data Deduplication in DSM 7.2.1
+
+- DS1522+, DS1621+, DS1621xs+, DS1821+, DS1823xs+, DS423+, DS723+ and DS923+.
+
+These models have "tiny btrfs data deduplication" enabled and only need 4GB of memory or more.
+
+In my test on a DS720+ with only 2GB of memory I got a message saying at 4GB of system memory was needed.
+https://www.reddit.com/r/synology/comments/18oyu21/data_deduplication_only_needs_4gb_of_memory/
 
 <br>
