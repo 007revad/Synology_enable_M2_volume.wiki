@@ -1,6 +1,6 @@
 ### Synology models that officially support deduplication
 
-https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplication
+https://kb.synology.com/en-global/DSM/tutorial/Which_models_support_data_deduplication
 
 **Which Synology NAS models support data deduplication?**
 - FS6400, FS3600, FS3410, FS3400, FS2500
@@ -22,13 +22,13 @@ https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplicati
 
 **Configure Data Deduplication:**
 
-https://kb.synology.com/en-br/DSM/help/DSM/StorageManager/volume_btrfs_dedup?version=7
+https://kb.synology.com/en-global/DSM/help/DSM/StorageManager/volume_btrfs_dedup?version=7
 
 <br>
 
 **Configure Snapshot Replication and Data Deduplication:**
 
-https://kb.synology.com/en-br/DSM/tutorial/Configure_snapshot_replication_and_data_deduplication
+https://kb.synology.com/en-global/DSM/tutorial/Configure_snapshot_replication_and_data_deduplication
 
 <br>
 
