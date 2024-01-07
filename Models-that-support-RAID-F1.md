@@ -7,7 +7,7 @@ Models checked: DS1821+, DS1520+, DS720+
 
 <br>
 
-https://kb.synology.com/en-ro/DSM/tutorial/Which_Synology_NAS_models_support_RAID_F1
+https://kb.synology.com/en-global/DSM/tutorial/Which_Synology_NAS_models_support_RAID_F1
 
 *Synology stopped updating this list in Oct 2022*
 
