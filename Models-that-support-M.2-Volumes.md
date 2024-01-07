@@ -1,6 +1,6 @@
 Synology NAS models that officially support M.2 volumes (on DSM 7.2 and above).
 
-https://kb.synology.com/en-ph/DSM/tutorial/Which_models_support_M_2_SSD_storage_pool
+https://kb.synology.com/en-global/DSM/tutorial/Which_models_support_M_2_SSD_storage_pool
 
 Which Synology NAS models support using M.2 SSDs to create storage pools?
 
