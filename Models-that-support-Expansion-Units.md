@@ -2,13 +2,13 @@
 
 [Which Synology NAS model can I use with Synology Expansion Units?](https://kb.synology.com/en-us/DSM/tutorial/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units)
 
-See also https://www.synology.com/en-us/compatibility?search_by=category&category=expansion_units
+See also https://www.synology.com/en-global/compatibility?search_by=category&category=expansion_units
 
 <br>
 
 ### Expansion Unit cable type
 
-https://www.synology.com/en-us/products/spare_parts?search_by=category&category=Cable
+https://www.synology.com/en-global/products/spare_parts?search_by=category&category=Cable
 
 **6Gbps eSATA Cable**
 
