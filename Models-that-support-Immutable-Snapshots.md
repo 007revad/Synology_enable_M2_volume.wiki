@@ -1,6 +1,6 @@
 Synology says Immutable Snapshots and WORM are only available on '20 series and newer models. 
 
-https://kb.synology.com/en-br/DSM/tutorial/which_synology_nas_models_support_WriteOnce_and_secure_snapshots
+https://kb.synology.com/en-global/DSM/tutorial/which_synology_nas_models_support_WriteOnce_and_secure_snapshots
 
 | Series | Models |
 |-----------|--|
