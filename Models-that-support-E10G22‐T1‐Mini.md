@@ -1,4 +1,4 @@
-https://www.synology.com/en-us/products/E10G22-T1-Mini#specs
+https://www.synology.com/en-global/products/E10G22-T1-Mini#specs
 
 ### 23 series:
 - DS923+, DS723+
