@@ -1,4 +1,4 @@
-https://kb.synology.com/en-us/DSM/tutorial/Which_Synology_NAS_models_support_SSD_cache
+https://kb.synology.com/en-global/DSM/tutorial/Which_Synology_NAS_models_support_SSD_cache
 
 ## Which Synology NAS models support SSD cache?
 
@@ -57,10 +57,10 @@ M.2 2280 | NVMe / SATA | 19-series | RS1619xs+
 <br> </br>
 ### M.2 SSDs installed using an optional M.2 SSD adapter card
 
-&nbsp; [E10M20-T1](https://www.synology.com/en-id/compatibility?search_by=category&category=m2_ssd_e10m20&p=1) &nbsp;
-[M2D20](https://www.synology.com/en-id/compatibility?search_by=category&category=m2_ssd_m2d20&p=1) &nbsp;
-[M2D18](https://www.synology.com/en-id/compatibility?search_by=category&category=m2_ssd_m2d18&p=1) &nbsp;
-[M2D17](https://www.synology.com/en-id/compatibility?search_by=category&category=m2_ssd_m2d17&p=1)
+&nbsp; [E10M20-T1](https://www.synology.com/en-global/compatibility?search_by=category&category=m2_ssd_e10m20&p=1) &nbsp;
+[M2D20](https://www.synology.com/en-global/compatibility?search_by=category&category=m2_ssd_m2d20&p=1) &nbsp;
+[M2D18](https://www.synology.com/en-global/compatibility?search_by=category&category=m2_ssd_m2d18&p=1) &nbsp;
+[M2D17](https://www.synology.com/en-global/compatibility?search_by=category&category=m2_ssd_m2d17&p=1)
 
 M.2 SSD Adapter | Type | Protocol | Series | Models
 -- | -- | -- | -- | --
