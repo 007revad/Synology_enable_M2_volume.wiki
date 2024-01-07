@@ -1,4 +1,4 @@
-For full list including DSM 6 see <a href=https://kb.synology.com/en-my/DSM/tutorial/What_websites_does_Synology_NAS_connect_to_when_running_services_or_updating_software>What websites does my Synology NAS connect to when running services or updating software?</a>
+For full list including DSM 6 see <a href=https://kb.synology.com/en-global/DSM/tutorial/What_websites_does_Synology_NAS_connect_to_when_running_services_or_updating_software>What websites does my Synology NAS connect to when running services or updating software?</a>
 
 
 **Synology HDD/SSD Update Pack Download Site**
