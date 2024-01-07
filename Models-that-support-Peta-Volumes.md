@@ -1,4 +1,4 @@
-https://kb.synology.com/en-br/DSM/tutorial/What_is_Btrfs_Peta_Volume
+https://kb.synology.com/en-global/DSM/tutorial/What_is_Btrfs_Peta_Volume
 
 - Applied models:
     - FS-series: FS6400, FS3600, FS3410, FS3400, FS2017
