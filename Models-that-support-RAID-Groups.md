@@ -1,4 +1,4 @@
-https://kb.synology.com/en-us/DSM/tutorial/Which_models_support_RAID_Group
+https://kb.synology.com/en-global/DSM/tutorial/Which_models_support_RAID_Group
 
 *Synology stopped updating this list in Oct 2022*
 
@@ -20,4 +20,4 @@ Updated by 007revad July 2023 - Added HD6500, SA6400, SA3610, SA3410 and DS1823x
 - RS3614xs+, RS3614RPxs, RS3614xs
 - RS10613xs+, RS3413xs+
   
-https://kb.synology.com/en-us/DSM/tutorial/What_is_RAID_Group
+https://kb.synology.com/en-global/DSM/tutorial/What_is_RAID_Group
