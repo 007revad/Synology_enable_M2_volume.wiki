@@ -1,4 +1,4 @@
-### Synology models that officially support deduplication
+### Synology models that officially support data deduplication
 
 https://kb.synology.com/en-global/DSM/tutorial/Which_models_support_data_deduplication
 
@@ -34,7 +34,7 @@ https://kb.synology.com/en-global/DSM/tutorial/Configure_snapshot_replication_an
 
 ***
 
-### Undocumented models that support deduplication
+### Undocumented models that support data deduplication
 
 DiskStation models that support Tiny Btrfs Data Deduplication in DSM 7.2.1
 
