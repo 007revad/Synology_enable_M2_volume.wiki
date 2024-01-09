@@ -7,7 +7,7 @@ This is a place for me to store information of what various Synology models supp
 * [Expansion Unit support in DSM-7.2.1](https://github.com/007revad/Synology_enable_M2_volume/wiki/Expansion-Unit-support-in-DSM-7.2.1)
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
 * [Linux Kernel in each platform arch](https://github.com/007revad/Synology_enable_M2_volume/wiki/Linux-Kernel-in-each-platform-arch)
-* [Models that run fans full due to PCIe NIC](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-run-fans-full-due-to-PCIe-NIC)
+* [Models that run fans full speed due to PCIe NIC](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-run-fans-full-due-to-PCIe-NIC)
 * [Models that support 200TB Volumes](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-200TB-Volumes)
 * [Models that support Deduplication](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-Deduplication)
 * [Models that support E10G22‐T1‐Mini](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-E10G22%E2%80%90T1%E2%80%90Mini)
