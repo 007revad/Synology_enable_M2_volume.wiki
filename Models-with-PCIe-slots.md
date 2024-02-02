@@ -5,19 +5,19 @@ DS723+		E10G22-T1-Mini - PCIe 3.0 x2
 DS923+		E10G22-T1-Mini - PCIe 3.0 x2
 DS1517+		Gen3 x8 slot (x8 link)
 DS1522+		E10G22-T1-Mini - PCIe 3.0 x2
-DS1618+		
+DS1618+		Gen3 x8 slot (x4 link)
 DS1621+		Gen3 x8 slot (x4 link)
-DS1621xs+	
-DS1817+		
-DS1819+		
+DS1621xs+	Gen3 x8 slot (x8 link)
+DS1817+		Gen2 x8 slot (x4 link)
+DS1819+		Gen3 x8 slot (x4 link)
 DS1821+		Gen3 x8 slot (x4 link)
-DS1823xs+	
-DS2419+		
-DS2419+II	
-DS2422+		
-DS3018xs	
-DS3617xs	
-DS3617xsII	
+DS1823xs+	Gen3 x8 slot (x4 link)
+DS2419+		Gen3 x8 slot (x4 link)
+DS2419+II	Gen3 x8 slot (x4 link)
+DS2422+		Gen3 x8 slot (x4 link)
+DS3018xs	Gen3 x8 slot (x8 link)
+DS3617xs	Gen3 x8 slot (x8 link)
+DS3617xsII	Gen3 x8 slot (x8 link)
 DS3622xs+	1 x Gen3 x8 slot (x8 link)
 
 
