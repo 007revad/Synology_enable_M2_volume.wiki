@@ -26,41 +26,41 @@ RS818+
 RS818RP+	
 RS820+		
 RS820RP+	
-RS822+		
-RS822RP+	
+RS822+		Gen3 x8 slot (x4 link)
+RS822RP+	Gen3 x8 slot (x4 link)
 RS1219+		
-RS1221+		
-RS1221RP+	
-RS1619xs+	
-RS18016xs+	
-RS18017xs+	2 PCIe slots
+RS1221+		Gen3 x8 slot (x4 link)
+RS1221RP+	Gen3 x8 slot (x4 link)
+RS1619xs+	Gen3 x8 slot (x8 link)
 RS2418+		
 RS2418RP+	
 RS2421+		
 RS2421RP+	
-RS2423+		
-RS2423RP+	
+RS2423+		Gen3 x8 slot (x4 link)
+RS2423RP+	Gen3 x8 slot (x4 link)
 RS2818RP+	
-RS2821RP+	
+RS2821RP+	Gen3 x8 slot (x4 link)
 RS3617RPxs	2 PCIe slots
 RS3617xs+	2 PCIe slots
 RS3617xs	2 PCIe slots
-RS3618xs	2 PCIe slots
-RS3621RPxs	2 PCIe slots
-RS3621xs+	2 PCIe slots
+RS3618xs	2 x Gen3 x8 slots (x8 link)
+RS3621xs+	2 x Gen3 x8 slots (x8 link)
+RS3621RPxs	2 x Gen3 x8 slots (x8 link)
 RS4017xs+	2 PCIe slots
-RS4021xs+	2 PCIe slots
+RS4021xs+	2 x Gen3 x8 slots (x8 link)
+RS18016xs+	
+RS18017xs+	2 PCIe slots
 
 FS1018		Gen3 x8 slot (x8 link)
 FS2017		Gen3 x8 slot (x8 link)
 FS2500		Gen3 x8 slot (x4 link)
-FS3017		2 PCIe slots
+FS3017		2 PCIe slots, 1 x Gen3 x16 slot (x16 link), 1 x Gen3 x8 slot (x8 link)
 FS3400		Gen3 x8 slot (x8 link)
 FS3410		2 x Gen3 x8 slots (x8 link)
 FS3600		Gen3 x8 slot (x8 link)
 FS6400		2 x Gen3 x8 slots (x8 link)
 
-HD6500		4 PCIe slots, 2 x Gen3 x16 slot (x16 link), 2 x Gen3 x8 slots (x8 link)
+HD6500		4 PCIe slots, 2 x Gen3 x16 slot2 (x16 link), 2 x Gen3 x8 slots (x8 link)
 
 SA3200D		Gen3 x8 slot (x8 link) (per controller)
 SA3400		2 x Gen3 x8 slots (x8 link)
