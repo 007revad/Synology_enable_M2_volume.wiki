@@ -40,16 +40,16 @@ RS2423+		Gen3 x8 slot (x4 link)
 RS2423RP+	Gen3 x8 slot (x4 link)
 RS2818RP+	
 RS2821RP+	Gen3 x8 slot (x4 link)
-RS3617RPxs	2 PCIe slots
-RS3617xs+	2 PCIe slots
-RS3617xs	2 PCIe slots
+RS3617xs+	2 x Gen3 x8 slots (x8 link)
+RS3617xs	2 x Gen3 x8 slots (x8 link)
+RS3617RPxs	2 x Gen3 x8 slots (x8 link)
 RS3618xs	2 x Gen3 x8 slots (x8 link)
 RS3621xs+	2 x Gen3 x8 slots (x8 link)
 RS3621RPxs	2 x Gen3 x8 slots (x8 link)
-RS4017xs+	2 PCIe slots
+RS4017xs+	2 x Gen3 x8 slots (x8 link)
 RS4021xs+	2 x Gen3 x8 slots (x8 link)
-RS18016xs+	
-RS18017xs+	2 PCIe slots
+RS18016xs+	2 x Gen3 x8 slots (x8 link)
+RS18017xs+	2 x Gen3 x8 slots (x8 link)
 
 FS1018		Gen3 x8 slot (x8 link)
 FS2017		Gen3 x8 slot (x8 link)
