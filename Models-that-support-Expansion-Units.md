@@ -12,7 +12,7 @@ https://www.synology.com/en-global/products/spare_parts?search_by=category&categ
 
 **6Gbps eSATA Cable**
 
-* RX418, RX415, RX410, DX517, DX513, DX213
+* RX418, RX415, RX410, DX517, DX513, DX213, DX510
 
 **External MiniSAS HD Cable**
 
