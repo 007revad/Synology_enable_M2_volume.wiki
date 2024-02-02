@@ -51,11 +51,11 @@ RS3621xs+	2 PCIe slots
 RS4017xs+	2 PCIe slots
 RS4021xs+	2 PCIe slots
 
-FS1018		
-FS2017		
+FS1018		Gen3 x8 slot (x8 link)
+FS2017		Gen3 x8 slot (x8 link)
 FS2500		Gen3 x8 slot (x4 link)
 FS3017		2 PCIe slots
-FS3400		
+FS3400		Gen3 x8 slot (x8 link)
 FS3410		2 x Gen3 x8 slots (x8 link)
 FS3600		Gen3 x8 slot (x8 link)
 FS6400		2 x Gen3 x8 slots (x8 link)
