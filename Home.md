@@ -32,5 +32,6 @@ This is a place for me to store information of what various Synology models supp
 * [RAID min and max drives](https://github.com/007revad/Synology_enable_M2_volume/wiki/RAID-min-and-max-drives)
 * [SSD TRIM support](https://github.com/007revad/Synology_enable_M2_volume/wiki/SSD-TRIM-support)
 * [StorageManager package support](https://github.com/007revad/Synology_enable_M2_volume/wiki/StorageManager-package-support)
+* [Synology HDDs and SSDs](https://github.com/007revad/Synology_enable_M2_volume/wiki/Synology-HDDs-and-SSDs)
 * [Synology Update sites](https://github.com/007revad/Synology_enable_M2_volume/wiki/Synology-Update-sites)
 * [WDDA information](https://github.com/007revad/Synology_enable_M2_volume/wiki/WDDA-information)
