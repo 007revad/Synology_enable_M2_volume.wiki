@@ -2,8 +2,8 @@
 
 | Drive Series | Type           | Drive Model | Manufacturer | Based on |
 |--------------|----------------|-------------|--------------|----------|
-| Plus         | SATA 3.5" HDD  | HAT3310     | Toshiba      | ??? |
-| Plus         | SATA 3.5" HDD  | HAT3300     | Seagate      | ??? |
+| Plus         | SATA 3.5" HDD  | HAT3310     | Toshiba      | N300     |
+| Plus         | SATA 3.5" HDD  | HAT3300     | Seagate      | Ironwolf |
 | Enterprise   | SATA 3.5" HDD  | HAT5310     | ??? | ??? |
 | Enterprise   | SATA 3.5" HDD  | HAT5300     | ??? | ??? |
 | | | | | |
