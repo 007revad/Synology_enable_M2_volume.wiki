@@ -18,7 +18,7 @@ Models that support 200TB volumes
   - All HD models
   - All SA models
 
-</br>
+<br>
 
 There are 2 models that support 200TB volumes and SHR, that have no supportraidgroup
   1. RS2423+
@@ -29,3 +29,15 @@ There are 2 models that support 200TB volumes and SHR, that have no supportraidg
 | supportraidgroup       |              | "yes         | "yes"       |           |
 | supportraidgroup       |              |              |             | RS2423+   |
 | supportraidgroup       |              |              |             | RS2423RP+ |
+
+<br>
+
+### Models that support 200TB volumes even though Synology says they don't
+
+| Model       | Memory Needed | File System | RAID Type      |
+| ------------|---------------|-------------|----------------|
+| DS1522+     | 32GB or more  | Btrfs       | RAID 5 or 6 ?  |
+| DS1621+     | 32GB or more  | Btrfs       | RAID 5 or 6 ?  |
+| DS1821+     | 32GB or more  | Btrfs       | RAID 5 or 6 ?  |
+
+<br>
