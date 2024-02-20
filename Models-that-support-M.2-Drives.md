@@ -1,3 +1,5 @@
+https://kb.synology.com/en-id/DSM/tutorial/Which_Synology_NAS_models_support_SSD_cache
+
 Synology NAS models with internal M.2 slots or that officially support M.2 PCIe cards
 
 ### DiskStations
