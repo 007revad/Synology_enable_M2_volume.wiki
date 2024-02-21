@@ -3,6 +3,8 @@
 This is a place for me to store information of what various Synology models support.
 
 * [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
+  * What kind of CPU does my Synology NAS have?
+  * List of Synology model by architecture
 * [DSM versions per model](https://github.com/007revad/Synology_enable_M2_volume/wiki/DSM-versions-per-model)
   * First and latest DSM version per model
 * [eSATA Expansion Box Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Box-Support)
