@@ -1,6 +1,6 @@
 ## Synology information wiki
 
-Information of what various Synology models support.
+Information of what various Synology models support
 
 * [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
   * What kind of CPU does my Synology NAS have?
