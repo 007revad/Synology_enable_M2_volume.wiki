@@ -7,7 +7,7 @@ This is a place for me to store information of what various Synology models supp
   * List of Synology model by architecture
 * [DSM versions per model](https://github.com/007revad/Synology_enable_M2_volume/wiki/DSM-versions-per-model)
   * First and latest DSM version per model
-* [eSATA Expansion Box Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Box-Support)
+* [eSATA Expansion Unit Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Unit-Support)
 * [Expansion Unit support in DSM-7.2.1](https://github.com/007revad/Synology_enable_M2_volume/wiki/Expansion-Unit-support-in-DSM-7.2.1)
 * [HDD SSD Help](https://github.com/007revad/Synology_enable_M2_volume/wiki/HDD-SSD-Help)
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
