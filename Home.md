@@ -3,16 +3,10 @@
 Information of what various Synology models support
 
 * [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
-  * What kind of CPU does my Synology NAS have?
-  * List of Synology models by CPU architecture.
 * [DSM versions per model](https://github.com/007revad/Synology_enable_M2_volume/wiki/DSM-versions-per-model)
-  * First and latest DSM version per model.
 * [eSATA Expansion Unit Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Unit-Support)
-  * Table of which Synology NAS officially support which Synology eSATA expansion unit.
 * [Expansion Unit support in DSM-7.2.1](https://github.com/007revad/Synology_enable_M2_volume/wiki/Expansion-Unit-support-in-DSM-7.2.1)
-  * Geminilake technical information I used to create [Synology_enable_eunit](https://github.com/007revad/Synology_enable_eunit)
 * [HDD SSD Help](https://github.com/007revad/Synology_enable_M2_volume/wiki/HDD-SSD-Help)
-  * Synology's HDD/SSD help page.
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
 * [Linux Kernel in each platform arch](https://github.com/007revad/Synology_enable_M2_volume/wiki/Linux-Kernel-in-each-platform-arch)
 * [Models that run fans full speed due to PCIe NIC](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-run-fans-full-due-to-PCIe-NIC)
