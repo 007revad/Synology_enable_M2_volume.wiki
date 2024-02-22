@@ -6,6 +6,7 @@ Information of what various Synology models support
 * [DSM versions per model](https://github.com/007revad/Synology_enable_M2_volume/wiki/DSM-versions-per-model)
 * [eSATA Expansion Unit Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Unit-Support)
 * [Expansion Unit support in DSM-7.2.1](https://github.com/007revad/Synology_enable_M2_volume/wiki/Expansion-Unit-support-in-DSM-7.2.1)
+* [FAN Speed Modes](https://github.com/007revad/Synology_enable_M2_volume/wiki/FAN-Speed-Modes)
 * [HDD SSD Help](https://github.com/007revad/Synology_enable_M2_volume/wiki/HDD-SSD-Help)
 * [Ironwolf Health](https://github.com/007revad/Synology_enable_M2_volume/wiki/Ironwolf-Health)
 * [Linux Kernel in each platform arch](https://github.com/007revad/Synology_enable_M2_volume/wiki/Linux-Kernel-in-each-platform-arch)
