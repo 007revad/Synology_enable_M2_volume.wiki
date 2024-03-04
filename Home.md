@@ -31,6 +31,7 @@ Information of what various Synology models support
 * [Models with PCIe slots & no NVMe support](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-with-PCIe-slots-&-no-NVMe-support)
 * [PCIe network cards](https://github.com/007revad/Synology_enable_M2_volume/wiki/PCIe-network-cards)
 * [RAID min and max drives](https://github.com/007revad/Synology_enable_M2_volume/wiki/RAID-min-and-max-drives)
+* [SSD Sequential I/O Cache](https://github.com/007revad/Synology_enable_M2_volume/wiki/SSD-Sequential-I-O-Cache)
 * [SSD TRIM support](https://github.com/007revad/Synology_enable_M2_volume/wiki/SSD-TRIM-support)
 * [StorageManager package support](https://github.com/007revad/Synology_enable_M2_volume/wiki/StorageManager-package-support)
 * [Synology HDDs and SSDs](https://github.com/007revad/Synology_enable_M2_volume/wiki/Synology-HDDs-and-SSDs)
