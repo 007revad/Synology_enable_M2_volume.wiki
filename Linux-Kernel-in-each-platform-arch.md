@@ -1,6 +1,6 @@
 ### Linux Kernel in each platform that supports DSM 7.2
 
-| Platform arch | Kernel |
+| [Platform arch](https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have) | Kernel |
 |---------------|--------|
 | epyc7002 | 5.10.x |
 | rtd1619b | 5.10.x |
