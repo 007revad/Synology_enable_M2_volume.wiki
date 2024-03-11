@@ -1,5 +1,7 @@
 Synology NAS models that have /etc.defaults/model.dtb, /etc/model.dtb and /run/model.dtb
 
+Last updated 11 March 2024
+
 ### DSM 7.2-64570
 
 | Model        | CPU Model               | CPU Arch      |
