@@ -26,6 +26,7 @@ Information of what various Synology models support
 * [Models that support SSD Cache](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-SSD-Cache)
 * [Models that support UASP](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-support-UASP)
 * [Models that use DeviceTree](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-use-DeviceTree)
+* [Models that use sata1 instead of sda](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-that-use-sata1-instead-of-sda)
 * [Models with internal M.2 slots](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-with-internal-M.2-slots)
 * [Models with PCIe slots](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-with-PCIe-slots)
 * [Models with PCIe slots & no NVMe support](https://github.com/007revad/Synology_enable_M2_volume/wiki/Models-with-PCIe-slots-&-no-NVMe-support)
