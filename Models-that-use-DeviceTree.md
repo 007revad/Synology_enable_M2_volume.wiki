@@ -4,8 +4,11 @@ Synology NAS models that have /etc.defaults/model.dtb, /etc/model.dtb and /run/m
 
 | Model        | CPU Model               | CPU Arch      |
 |--------------|-------------------------|---------------|
+| DS124        | Realtek RTD1619B        | rtd1619b      |
 | DS220+       | Intel Celeron J4025     | Geminilake    |
 | DS223        | Realtek RTD1619B        | rtd1619b      |
+| DS223j       | Realtek RTD1619B        | rtd1619b      |
+| DS224+       | Intel Celeron J4125     | Geminilake    |
 | DS420+       | Intel Celeron J4025     | Geminilake    |
 | DS423+       | Intel Celeron J4125     | Geminilake    |
 | DS423        | Realtek RTD1619B        | rtd1619b      |
@@ -46,8 +49,11 @@ Synology NAS models that have /etc.defaults/model.dtb, /etc/model.dtb and /run/m
 ### Flat list
 
 ```
+DS124
 DS220+
 DS223
+DS223j
+DS224+
 DS420+
 DS423+
 DS423
