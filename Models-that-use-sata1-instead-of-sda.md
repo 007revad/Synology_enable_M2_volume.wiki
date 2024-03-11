@@ -1,5 +1,3 @@
-## Models that use sata1 instead of sda
-
 Last updated 11 March 2024
 
 During 2019 Synology started using device tree and sata1, sata2 etc instead of sda, sdb etc, for new '20 series models with CPUs that Synology hadn't previously used.
