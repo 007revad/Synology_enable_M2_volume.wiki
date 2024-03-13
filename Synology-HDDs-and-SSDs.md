@@ -4,15 +4,18 @@
 |--------------|----------------|-------------|--------------|--------------|
 | Plus         | SATA 3.5" HDD  | HAT3310     | Toshiba      | N300         |
 | Plus         | SATA 3.5" HDD  | HAT3300     | Seagate      | Ironwolf     |
-| Enterprise   | SATA 3.5" HDD  | HAT5310     | Seagate?     | Ironwolf Pro? |
+| Enterprise   | SATA 3.5" HDD  | HAT5310     | Seagate? Toshiba? | Ironwolf Pro? MG09? |
 | Enterprise   | SATA 3.5" HDD  | HAT5300     | Toshiba      | MG08?         |
 | | | | | |
 | Enterprise   | SAS 3.5" HDD   | HAS5300     | Toshiba      | MG08?         |
 | | | | | |
 | Enterprise   | SATA 2.5" SSD  | SAT5210     | ??? | ??? |
+| Enterprise   | SATA 2.5" SSD  | SAT5200     | ??? | ??? |
 | | | | | |
 | Enterprise   | M.2 22110 NVMe | SNV3510     | ??? | ??? |
+| | | | | |
 | Enterprise   | M.2 2280 NVMe  | SNV3410     | Seagate? | ??? |
+| Enterprise   | M.2 2280 NVMe  | SNV3400     | Seagate? | ??? |
 
 <br>
 
