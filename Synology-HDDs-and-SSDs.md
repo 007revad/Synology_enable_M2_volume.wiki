@@ -7,7 +7,7 @@
 | Enterprise   | SATA 3.5" HDD  | HAT5310     | Seagate?     | Ironwolf Pro? |
 | Enterprise   | SATA 3.5" HDD  | HAT5300     | Toshiba      | MG08?         |
 | | | | | |
-| Enterprise   | SAS 3.5" HDD   | HAS5300     | Toshiba?     | MG08?         |
+| Enterprise   | SAS 3.5" HDD   | HAS5300     | Toshiba      | MG08?         |
 | | | | | |
 | Enterprise   | SATA 2.5" SSD  | SAT5210     | ??? | ??? |
 | | | | | |
