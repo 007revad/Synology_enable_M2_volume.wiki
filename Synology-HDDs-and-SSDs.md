@@ -12,10 +12,11 @@
 | Enterprise   | SATA 2.5" SSD  | SAT5210     | ??? | ??? |
 | Enterprise   | SATA 2.5" SSD  | SAT5200     | ??? | ??? | Discontinued |
 | | | | | |
-| Enterprise   | M.2 22110 NVMe | SNV3510     | ??? | ??? |
-| | | | | |
 | Enterprise   | M.2 2280 NVMe  | SNV3410     | Seagate? | ??? |
 | Enterprise   | M.2 2280 NVMe  | SNV3400     | Seagate? | ??? | Discontinued |
+| | | | | |
+| Enterprise   | M.2 22110 NVMe | SNV3510     | ??? | ??? |
+| Enterprise   | M.2 22110 NVMe | SNV3500     | ??? | ??? | Discontinued |
 
 <br>
 
