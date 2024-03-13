@@ -4,10 +4,10 @@
 |--------------|----------------|-------------|--------------|--------------|
 | Plus         | SATA 3.5" HDD  | HAT3310     | Toshiba      | N300         |
 | Plus         | SATA 3.5" HDD  | HAT3300     | Seagate      | Ironwolf     |
-| Enterprise   | SATA 3.5" HDD  | HAT5310     | Toshiba?      | MG08?         |
-| Enterprise   | SATA 3.5" HDD  | HAT5300     | Seagate?      | Ironwolf Pro? |
+| Enterprise   | SATA 3.5" HDD  | HAT5310     | Seagate?     | Ironwolf Pro? |
+| Enterprise   | SATA 3.5" HDD  | HAT5300     | Toshiba      | MG08?         |
 | | | | | |
-| Enterprise   | SAS 3.5" HDD   | HAS5300     | Toshiba?      | MG08?         |
+| Enterprise   | SAS 3.5" HDD   | HAS5300     | Toshiba?     | MG08?         |
 | | | | | |
 | Enterprise   | SATA 2.5" SSD  | SAT5210     | ??? | ??? |
 | | | | | |
@@ -15,3 +15,10 @@
 | Enterprise   | M.2 2280 NVMe  | SNV3410     | Seagate? | ??? |
 
 <br>
+
+### Synology HDD compatibility policy explained
+
+https://www.blackvoid.club/synology-hdd-compatibility-policy-explained/
+
+<br>
+
