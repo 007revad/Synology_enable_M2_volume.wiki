@@ -6,6 +6,18 @@ See also https://www.synology.com/en-global/compatibility?search_by=category&cat
 
 <br>
 
+### Expansion Unit speed
+
+| Model     | Port Type | Speed    | Comment  |
+|-----------|-----------|----------|----------|
+| DX517     | eSATA III | 6 Gbps   | 750 MB/s shared between 5 drives |
+| RX418     | eSATA III | 6 Gbps   | 750 MB/s shared between 4 drives |
+| RX415     | eSATA III | 6 Gbps   | 750 MB/s shared between 4 drives |
+| DX513     | eSATA II  | 3 Gbps   | 375 MB/s shared between 5 drives |
+| DX213     | eSATA II  | 3 Gbps   | 375 MB/s shared between 2 drives |
+| DX510     | eSATA I   | 1.5 Gbps | 187 MB/s shared between 5 drives |
+| RX410     | eSATA I   | 1.5 Gbps | 187 MB/s shared between 4 drives |
+
 ### Expansion Unit cable type
 
 https://www.synology.com/en-global/products/spare_parts?search_by=category&category=Cable
