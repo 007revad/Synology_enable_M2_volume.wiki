@@ -6,7 +6,7 @@ https://www.reddit.com/r/synology/comments/186s6h8/comment/kbaue3c/
 |-------------------|-------|-------|-------|-------|-------|------------|
 | model.dtb         | no    | yes   | no    | no    | no    | see Note 1 |
 | synoinfo.conf     | yes   | yes   | no    | no    | no    | see Note 1 |
-| scemd             | yes   | yes   | no    | no    | no    | see Note 1 |
+| scemd             | yes   | yes   | no    | no    | no    | OK         |
 | scemd.xml         | yes   | yes   | yes   | yes   | yes   | OK         |
 | libhwcontrol.so.1 | yes   | yes   | yes   | yes   | yes   | OK         |
 | diskaction.xml    | no    | no    | no    | yes   | yes   | OK see Note 2 |
