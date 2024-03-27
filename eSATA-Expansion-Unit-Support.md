@@ -1,3 +1,9 @@
+[Does the eSATA port of Synology products support eSATA disk enclosures with port multipliers?](https://kb.synology.com/en-us/DSM/tutorial/Does_the_eSATA_port_of_Synology_products_support_eSATA_disk_enclosures_with_port_multipliers)
+
+All Synology products do not support eSATA disk enclosures with port multipliers. The installed drives on eSATA disk enclosures with port multipliers may not be recognized by Synology products. If you would like to use external disk enclosures with multiple drives, we recommend you to use Synology Expansion Units. Please see the compatibility list [here](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Compatibility_List/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units) for more information.
+
+<br>
+
 [Which Synology DiskStation RackStation can I use with Synology Expansion Units](https://kb.synology.com/en-global/DSM/tutorial/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units)
 
 ### eSATA Expansion Unit Support
