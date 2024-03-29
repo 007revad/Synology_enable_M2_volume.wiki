@@ -1,10 +1,10 @@
 ### Linux Kernel in each platform that supports DSM 7.2
 
-| [Platform arch](https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have) | Kernel |
-|---------------|--------|
-| epyc7002 | 5.10.x |
-| rtd1619b | 5.10.x |
-| | |
+| [Platform arch](https://kb.synology.com/en-global/DSM/tutorial/What_kind_of_CPU_does_my_NAS_have) | Kernel | Models |
+|----------|--------|--------|
+| epyc7002 | 5.10.x | SA6400 |
+| rtd1619b | 5.10.x | DS124, DS423, DS223j and DS223 |
+| | | |
 | apollolake | 4.4.x |
 | armada37xx | 4.4.x |
 | broadwell | 4.4.x |
@@ -19,12 +19,12 @@
 | r1000 | 4.4.x |
 | rtd1296 | 4.4.x |
 | v1000 | 4.4.x |
-| | |
+| | | |
 | avoton | 3.10.x |
 | braswell | 3.10.x |
 | bromolow | 3.10.x |
 | grantley | 3.10.x |
-| | |
+| | | |
 | alpine | 3.10.x-bsp |
 | alpine4k | 3.10.x-bsp |
 | armada38x | 3.10.x-bsp |
