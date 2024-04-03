@@ -1,4 +1,4 @@
-Synology NAS models that have PCIe slots
+Synology NAS models that have PCIe slots (that support DSM 7.2.1)
 
 ```
 DS723+		Gen3 x2 slot - E10G22-T1-Mini only
