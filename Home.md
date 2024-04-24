@@ -2,6 +2,8 @@
 
 Information of what various Synology models support
 
+This wiki is replicated at https://github.com/007revad/Synology_Information_Wiki
+
 * [CPU information](https://github.com/007revad/Synology_enable_M2_volume/wiki/CPU-information)
 * [DSM versions per model](https://github.com/007revad/Synology_enable_M2_volume/wiki/DSM-versions-per-model)
 * [eSATA Expansion Unit Support](https://github.com/007revad/Synology_enable_M2_volume/wiki/eSATA-Expansion-Unit-Support)
